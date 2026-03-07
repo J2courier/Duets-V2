@@ -1,8 +1,5 @@
 Context on Data Base
 
-I am using Xampp phpMyAdmin for localhost/server and database
-The useraccounts of phpMyAdmin is JFCompany and password is empty
-the database I have in this project is named in "tasklrdb" with tables of:
 - users with fields:
     - id
     - username
@@ -60,3 +57,4 @@ the database I have in this project is named in "tasklrdb" with tables of:
     - birthday
     - created_at
     - FOREIGN KEY (user_id) REFERENCES users(id)
+
