@@ -27,7 +27,7 @@ A modern task management and study tools application built with Java, combining 
 
 - **Language:** Java 22
 - **UI Framework:** Swing/AWT
-- **Database:** MySQL (via XAMPP)
+- **Database:** MySQL + MariaDB (via XAMPP)
 - **Build System:** Apache Ant
 - **IDE Support:** NetBeans, VS Code
 
